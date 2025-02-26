@@ -11,6 +11,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 **Cursos**
 
 [AI-900 AZURE AI FUNDAMENTALS - Microsoft Capacitation Week](https://www.youtube.com/watch?v=_dBmzUhKNwk) <br>
+[printAI900](https://www.youtube.com/hashtag/sprintai900) <br>
 [Introdução Prática ao Azure AI e Azure OpenAI Models](https://www.youtube.com/watch?v=EsvMqKzUsMA) <br>
 
 
